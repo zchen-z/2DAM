@@ -1,0 +1,5 @@
+# Lo que genera Maven al compilar
+target/
+
+# Contiene la contraseña de MySQL
+src/main/resources/META-INF/persistence.xml
